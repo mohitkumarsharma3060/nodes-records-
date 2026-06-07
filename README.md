@@ -7,12 +7,7 @@ A modern, fast, and scalable web application built using **React + Vite** for th
 * ⚡ **Fast Development** with Vite HMR (Hot Module Replacement)
 * 🎨 **Modern UI Components** using React
 * 🔥 **Reusable Component Architecture**
-* 📡 **API Integration**
-* 🧠 **State Management**
-* 📱 **Responsive Design**
-* 🐍 **Python Backend Support**
-* 🛠 **Clean Folder Structure**
-* 🚀 **Production Optimized Build**
+
 
 ---
 
@@ -54,7 +49,6 @@ project-root/
 │
 │
 │── package.json
-│── vite.config.js
 │── README.md
 ```
 
